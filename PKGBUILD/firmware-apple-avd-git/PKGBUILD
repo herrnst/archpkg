@@ -1,8 +1,8 @@
 # Apple AVD firmware PKGBUILD
 
-_tagver=0.1
-_commitdate=20260919
-_commitid=220b1e70c9d7dcccbf66d5194e372300aa3c5a32
+_tagver=0.2
+_commitdate=20261028
+_commitid=c870554fce20b9ee5ac46885c698d11e6a313948
 
 pkgname=firmware-apple-avd-git
 pkgver=${_tagver}+git${_commitdate}.${_commitid:0:7}
@@ -30,7 +30,7 @@ build() {
 
   # Prepare build
   mkdir -p build
-  meson setup --cross-file=./llvm.ini --buildtype=release -Dprefix=/usr build && cd build
+  meson setup --cross-file=./llvm.ini --buildtype=release -Dvideo-codecs=all -Dprefix=/usr build && cd build
   meson compile
 }
 
