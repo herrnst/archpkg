@@ -16,7 +16,7 @@
 buildarch=8
 
 pkgbase=linux-aarch64-asahi
-pkgver=7.3.5
+pkgver=7.3.9
 pkgrel=1
 
 _srcdir="linux-asahi-${pkgver}-asahi"
@@ -35,10 +35,10 @@ source=(
   https://github.com/herrnst/linux-asahi/archive/refs/tags/v${pkgver}-asahi.tar.gz
   config         # merged olddefconfig+asahi+asahiedge config file
 )
-sha256sums=('f0ac268bd775cd703f64b86334bccd951d30adf206aadf6cb59b61ed54c50608'
-            '6c3ae185de99391110e8f372ff7feffee38bff50c46e3da65ecf860fb8f5e1ae')
-b2sums=('fb2c8d3c9c0fd5b6a049a51816fb2b2d353f3afb22dfb1efb63b0fa4d6a29da6100c481128fb6f0fe538edda8a89d3372c253a70625c37ed2f516925324971e3'
-        '74ee33f726a90ad755019b296a23e407e7fb6550b1a00f6e131d6787e89fe9bf3a3600492bdae90110d621abdfd427cd967f49d7453d39024814bef8051d9efc')
+sha256sums=('e0c210cfcdae3acdfd9c8e5efe9ad253891110fab02c8f02b39660328525b196'
+            'e7ab1ea3e23423a9dc0a26cac61fca7fb33720e1706c5c24e2ae4e0e0034a343')
+b2sums=('539afaf62cdc91dcbaae1e9234f97e162b6371e95eadbdff8c37b11ecc7021e7adf27c3c768f9224ce2f2b6fa1863dbb6be35477d27d71b073211d6c68372bbd'
+        '48de3355d31f96e0a2b162e9bbd547eed87ef11019c11c570eb16d43cfd2134c4dd22a1b9acc5739f1908ea9e19e80d05fd9fb45dd1d960e53aaee0e09399f60')
 
 prepare() {
   cd $_srcdir
