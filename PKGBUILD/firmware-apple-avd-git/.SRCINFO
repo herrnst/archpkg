@@ -1,6 +1,6 @@
 pkgbase = firmware-apple-avd-git
 	pkgdesc = Apple AVD firmware
-	pkgver = 0.2+git20261028.c870554
+	pkgver = 0.2.1+git20261218.5fad25b
 	pkgrel = 1
 	url = https://github.com/AsahiLinux/avd-fw.git
 	arch = aarch64
@@ -8,7 +8,7 @@ pkgbase = firmware-apple-avd-git
 	makedepends = meson
 	makedepends = git
 	makedepends = clang
-	source = firmware-apple-avd-git::git+https://github.com/AsahiLinux/avd-fw.git#commit=c870554fce20b9ee5ac46885c698d11e6a313948
+	source = firmware-apple-avd-git::git+https://github.com/AsahiLinux/avd-fw.git#commit=5fad25b3108017abe77fcc40ece5176bc3c4ed91
 	sha512sums = SKIP
 
 pkgname = firmware-apple-avd-git

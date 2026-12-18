@@ -1,8 +1,8 @@
 # Apple AVD firmware PKGBUILD
 
-_tagver=0.2
-_commitdate=20261028
-_commitid=c870554fce20b9ee5ac46885c698d11e6a313948
+_tagver=0.2.1
+_commitdate=20261218
+_commitid=5fad25b3108017abe77fcc40ece5176bc3c4ed91
 
 pkgname=firmware-apple-avd-git
 pkgver=${_tagver}+git${_commitdate}.${_commitid:0:7}
